@@ -1,0 +1,17 @@
+# Node.js
+node_modules/
+
+# Cypress
+cypress/videos/
+cypress/screenshots/
+cypress/downloads/
+
+# Ruby/Bundler
+.bundle/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Log
+*.log

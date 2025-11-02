@@ -1,0 +1,8 @@
+{
+  "devDependencies": {
+    "cypress": "^15.5.0"
+  },
+  "scripts": {
+  "test:e2e": "cypress run --spec 'cypress/e2e/**/*.cy.js'"
+  }
+}
